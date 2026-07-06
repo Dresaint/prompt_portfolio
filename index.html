@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saint Portfolio</title>
+
+    <link rel="stylesheet" href="./css/output.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="bg-dark-blue">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-dark-blue shadow-md">
+        <nav class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-center md:justify-between">
+
+            <!-- Logo -->
+            <div class="hidden md:block">
+                <a href="#" class="text-white text-2xl font-bold tracking-wider">
+                    Saint
+                </a>
+            </div>
+
+            <!-- Social Links -->
+            <div class="bg-black rounded-full px-6 py-3 border-2 border-white/15">
+                <ul class="flex items-center gap-6 text-white/80 text-sm">
+
+                    <li>
+                        <a href="#" class="hover:text-white transition">
+                            <i class="fa-solid fa-house"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://github.com/yourusername"
+                            target="_blank"
+                            class="hover:text-white transition">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="mailto:youremail@example.com"
+                            class="hover:text-white transition">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://linkedin.com/in/yourprofile"
+                            target="_blank"
+                            class="hover:text-white transition">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://x.com/yourusername"
+                            target="_blank"
+                            class="hover:text-white transition">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+
+            <!-- Contact Button  -->
+            <div class="hidden md:block">
+                <a href="#contact"
+                    class="text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-100 hover:text-dark-blue transition border-2 border-white/10">
+                    Contact Me
+                </a>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="min-h-[60vh] w-full">
+        <div class="max-w-7xl mx-auto px-6 py-12 md:py-20">
+
+            <div class="flex flex-col-reverse md:flex-row items-center justify-between gap-12">
+
+                <!-- Text Content -->
+                <div class="w-full md:w-1/2 text-center md:text-left">
+
+                    <p class="text-blue-600 font-semibold uppercase tracking-widest mb-3">
+                        Full Stack Developer
+                    </p>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-7xl font-extrabold text-blue-600 leading-tight">
+                        Damilare
+                        <span class="text-blue-600">Daniels</span>
+                    </h1>
+
+                    <h2 class="mt-4 text-xl md:text-2xl font-semibold text-white">
+                        Building Modern & Responsive Web Experiences
+                    </h2>
+
+                    <p class="mt-6 text-gray-300 leading-relaxed max-w-xl mx-auto md:mx-0">
+                        I'm Damilare Daniels, a Full Stack Developer passionate about
+                        creating modern, responsive, and user-friendly web applications.
+                        I enjoy transforming ideas into functional digital experiences
+                        using contemporary technologies and best development practices.
+                    </p>
+
+                    <!-- CTA Buttons -->
+                    <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+
+                        <a href="#projects"
+                            class="bg-white text-dark-blue px-8 py-3 rounded-full font-semibold hover:bg-white transition">
+                            View Projects
+                        </a>
+
+                        <a href="#contact"
+                            class="border border-white/50 text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-dark-blue transition">
+                            Contact Me
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Image -->
+                <div class="w-full md:w-1/2 flex justify-center">
+
+                    <div
+                        class="w-64 h-64 sm:w-80 sm:h-80 lg:w-112.5 lg:h-112.5 overflow-hidden rounded-full shadow-2xl">
+
+                        <img
+                            src="./images/profile.jpg"
+                            alt="Damilare Daniels"
+                            class="w-full h-full object-cover object-center">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ====================== Projects Section ====================== -->
+    <section id="projects" class="bg-gray-50 py-20">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <!-- Heading -->
+            <div class="text-center mb-14">
+
+                <h2 class="text-4xl md:text-5xl font-bold text-blue-600">
+                    Featured <span class="text-blue-600">Projects</span>
+                </h2>
+
+                <p class="mt-5 max-w-3xl mx-auto text-gray-600 leading-relaxed">
+                    Here are some of the projects I've built to solve real-world
+                    problems using modern web technologies while focusing on
+                    responsive design, usability and clean user experiences.
+                </p>
+
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- ================= TeachHustle ================= -->
+
+                <article class="bg-white rounded-2xl border border-gray-200 shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-300 flex flex-col overflow-hidden">
+
+                    <img
+                        src="./images/teachhustle.png"
+                        alt="TeachHustle"
+                        class="w-full h-56 object-cover">
+
+                    <div class="p-6 flex flex-col flex-grow">
+
+                        <h3 class="text-2xl font-bold text-gray-900">
+                            TeachHustle
+                        </h3>
+
+                        <p class="mt-4 text-gray-600 leading-7 flex-grow">
+                            TeachHustle is a skill-building platform that empowers
+                            individuals to learn practical, income-generating skills.
+                            It provides an intuitive learning experience that helps
+                            users discover valuable opportunities and improve their
+                            earning potential.
+                        </p>
+
+                        <!-- Tech Stack -->
+                        <div class="flex flex-wrap gap-2 mt-6">
+
+                            <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-sm">
+                                React
+                            </span>
+
+                            <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-sm">
+                                Tailwind CSS
+                            </span>
+
+                        </div>
+
+                        <!-- Buttons -->
+                        <div class="mt-8 flex gap-3">
+
+                            <a
+                                href="https://teach-hustle-uaas.vercel.app"
+                                target="_blank"
+                                class="flex items-center gap-2 bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition">
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                                Live Demo
+
+                            </a>
+
+                            <a
+                                href="https://github.com/Dresaint/Teach_hustle.git"
+                                target="_blank"
+                                class="flex items-center gap-2 border border-blue-600 text-blue-600 px-5 py-2 rounded-full hover:bg-blue-600 hover:text-white transition">
+
+                                <i class="fa-brands fa-github"></i>
+
+                                GitHub
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- ================= MamaPutOnline ================= -->
+
+                <article class="bg-white rounded-2xl border border-gray-200 shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-300 flex flex-col overflow-hidden">
+
+                    <img
+                        src="./images/mamaputonline.png"
+                        alt="MamaPutOnline"
+                        class="w-full h-56 object-cover">
+
+                    <div class="p-6 flex flex-col flex-grow">
+
+                        <h3 class="text-2xl font-bold text-gray-900">
+                            MamaPutOnline
+                        </h3>
+
+                        <p class="mt-4 text-gray-600 leading-7 flex-grow">
+                            MamaPutOnline is a responsive online takeaway platform
+                            that allows customers to browse authentic Nigerian meals,
+                            place orders effortlessly, and enjoy a seamless digital
+                            food-ordering experience across devices.
+                        </p>
+
+                        <div class="flex flex-wrap gap-2 mt-6">
+
+                            <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-sm">
+                                HTML5
+                            </span>
+
+                            <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-sm">
+                                Tailwind CSS
+                            </span>
+
+                        </div>
+
+                        <div class="mt-8 flex gap-3">
+
+                            <a
+                                href="https://dresaint.github.io/prompt-mamaputonline/"
+                                target="_blank"
+                                class="flex items-center gap-2 bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition">
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                                Live Demo
+
+                            </a>
+
+                            <a
+                                href="https://github.com/Dresaint/prompt-mamaputonline.git"
+                                target="_blank"
+                                class="flex items-center gap-2 border border-blue-600 text-blue-600 px-5 py-2 rounded-full hover:bg-blue-600 hover:text-white transition">
+
+                                <i class="fa-brands fa-github"></i>
+
+                                GitHub
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- ================= HomeSphere ================= -->
+
+                <article class="bg-white rounded-2xl border border-gray-200 shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-300 flex flex-col overflow-hidden">
+
+                    <img
+                        src="./images/prompt_homesphere.jpg"
+                        alt="HomeSphere"
+                        class="w-full h-56 object-cover">
+
+                    <div class="p-6 flex flex-col flex-grow">
+
+                        <h3 class="text-2xl font-bold text-gray-900">
+                            HomeSphere
+                        </h3>
+
+                        <p class="mt-4 text-gray-600 leading-7 flex-grow">
+                            HomeSphere is a smart housing platform built to connect
+                            renters, landlords and real estate agents in Nigeria.
+                            It simplifies property discovery through a modern,
+                            responsive and user-friendly interface.
+                        </p>
+
+                        <div class="flex flex-wrap gap-2 mt-6">
+
+                            <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-sm">
+                                HTML5
+                            </span>
+
+                            <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-sm">
+                                Tailwind CSS
+                            </span>
+
+                        </div>
+
+                        <div class="mt-8 flex gap-3">
+
+                            <button
+                                class="flex items-center gap-2 bg-gray-400 text-white px-5 py-2 rounded-full cursor-not-allowed">
+
+                                <i class="fa-solid fa-clock"></i>
+
+                                Coming Soon
+
+                            </button>
+
+                            <a
+                                href="https://github.com/Dresaint/prompt_homesphere.git"
+                                target="_blank"
+                                class="flex items-center gap-2 border border-blue-600 text-blue-600 px-5 py-2 rounded-full hover:bg-blue-600 hover:text-white transition">
+
+                                <i class="fa-brands fa-github"></i>
+
+                                GitHub
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-white">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="text-center mb-14">
+
+                <h2 class="text-4xl md:text-5xl font-bold">
+                    Skills &
+                    <span class="text-blue-600">
+                        Tech Stack
+                    </span>
+                </h2>
+
+                <p class="mt-4 text-gray-600">
+                    Technologies I use to build responsive and scalable web applications.
+                </p>
+
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+                <!-- Card -->
+                <div class="bg-gray-50 rounded-xl p-6 text-center shadow hover:shadow-xl hover:-translate-y-2 transition">
+                    <i class="fa-brands fa-html5 text-5xl text-orange-500"></i>
+                    <h3 class="mt-4 font-semibold">HTML5</h3>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-6 text-center shadow hover:shadow-xl hover:-translate-y-2 transition">
+                    <i class="fa-brands fa-css3-alt text-5xl text-blue-500"></i>
+                    <h3 class="mt-4 font-semibold">CSS3</h3>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-6 text-center shadow hover:shadow-xl hover:-translate-y-2 transition">
+                    <i class="fa-brands fa-js text-5xl text-yellow-500"></i>
+                    <h3 class="mt-4 font-semibold">JavaScript</h3>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-6 text-center shadow hover:shadow-xl hover:-translate-y-2 transition">
+                    <i class="fa-brands fa-react text-5xl text-cyan-500"></i>
+                    <h3 class="mt-4 font-semibold">React</h3>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-6 text-center shadow hover:shadow-xl hover:-translate-y-2 transition">
+                    <i class="fa-brands fa-node-js text-5xl text-green-600"></i>
+                    <h3 class="mt-4 font-semibold">Node.js</h3>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-6 text-center shadow hover:shadow-xl hover:-translate-y-2 transition">
+                    <h3 class="text-5xl font-bold text-green-700">M</h3>
+                    <h3 class="mt-4 font-semibold">MongoDB</h3>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-6 text-center shadow hover:shadow-xl hover:-translate-y-2 transition">
+                    <i class="fa-brands fa-git-alt text-5xl text-red-500"></i>
+                    <h3 class="mt-4 font-semibold">Git</h3>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-6 text-center shadow hover:shadow-xl hover:-translate-y-2 transition">
+                    <i class="fa-brands fa-github text-5xl"></i>
+                    <h3 class="mt-4 font-semibold">GitHub</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==================== SERVICES ==================== -->
+    <section id="services" class="bg-gray-50 py-20">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <!-- Heading -->
+            <div class="text-center">
+
+                <h2 class="text-4xl md:text-5xl font-bold text-dark-blue">
+                    My <span class="text-blue-600">Services</span>
+                </h2>
+
+                <p class="mt-5 max-w-2xl mx-auto text-gray-600">
+                    I build modern, responsive and user-friendly web applications
+                    using the latest frontend and backend technologies.
+                </p>
+
+            </div>
+
+            <!-- Cards -->
+
+            <div class="mt-24 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Card -->
+
+                <div class="bg-white rounded-3xl shadow-lg p-8 hover:shadow-2xl hover:-translate-y-2 transition">
+
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center shadow-sm">
+
+                        <i class="fa-solid fa-code text-3xl text-blue-600"></i>
+
+                    </div>
+
+                    <h3 class="mt-7 text-2xl font-bold text-dark-blue leading-snug">
+                        Frontend Development
+                    </h3>
+
+                    <p class="mt-4 leading-7 text-gray-600">
+                        Building responsive, accessible and interactive user
+                        interfaces with HTML, Tailwind CSS, JavaScript and React.
+                    </p>
+
+                </div>
+
+                <!-- Card -->
+
+                <div class="bg-white rounded-3xl shadow-lg p-8 hover:shadow-2xl hover:-translate-y-2 transition">
+
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center">
+
+                        <i class="fa-solid fa-server text-3xl text-blue-600"></i>
+
+                    </div>
+
+                    <h3 class="mt-7 text-2xl font-bold text-dark-blue leading-snug">
+                        Full Stack Development
+                    </h3>
+
+                    <p class="mt-5 leading-8 text-gray-600">
+                        Developing scalable applications with secure APIs,
+                        backend services and modern databases.
+                    </p>
+
+                </div>
+
+                <!-- Card -->
+
+                <div class="bg-white rounded-3xl shadow-lg p-8 hover:shadow-2xl hover:-translate-y-2 transition">
+
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center">
+
+                        <i class="fa-solid fa-mobile-screen-button text-3xl text-blue-600"></i>
+
+                    </div>
+
+                    <h3 class="mt-7 text-2xl font-bold text-dark-blue leading-snug">
+                        Responsive Design
+                    </h3>
+
+                    <p class="mt-5 leading-8 text-gray-600">
+                        Creating layouts that look great and perform smoothly on
+                        mobile phones, tablets and desktop computers.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ===================== CONTACT ===================== -->
+
+    <section id="contact" class="py-20 bg-white">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="text-center">
+
+                <h2 class="text-4xl md:text-5xl font-bold text-dark-blue">
+                    Contact <span class="text-blue-600">Me</span>
+                </h2>
+
+                <p class="mt-5 text-gray-600">
+                    Have a project or opportunity? I'd love to hear from you.
+                </p>
+
+            </div>
+
+            <div class="mt-16 grid grid-cols-1 lg:grid-cols-2 gap-12">
+
+                <!-- Left -->
+
+                <div>
+
+                    <h3 class="text-3xl font-bold text-dark-blue">
+
+                        Let's Build Something Amazing 🚀
+
+                    </h3>
+
+                    <p class="mt-6 text-gray-600 leading-8">
+
+                        Whether you're looking for a developer, want to collaborate,
+                        or simply have a question, feel free to reach out.
+
+                    </p>
+
+                    <div class="mt-10 space-y-8">
+
+                        <div class="flex items-center gap-5">
+
+                            <div class="w-14 h-14 rounded-full bg-blue-100 flex items-center justify-center">
+
+                                <i class="fa-solid fa-envelope text-blue-600"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h4 class="font-semibold text-dark-blue">
+
+                                    Email
+
+                                </h4>
+
+                                <p class="text-gray-600">
+                                    damilaredaniels1810@gmail.com
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="flex items-center gap-5">
+
+                            <div class="w-14 h-14 rounded-full bg-blue-100 flex items-center justify-center">
+
+                                <i class="fa-solid fa-phone text-blue-600"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h4 class="font-semibold text-dark-blue">
+
+                                    Phone
+
+                                </h4>
+
+                                <p class="text-gray-600">
+                                    +234 814 656 7279
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="flex items-center gap-5">
+
+                            <div class="w-14 h-14 rounded-full bg-blue-100 flex items-center justify-center">
+
+                                <i class="fa-solid fa-location-dot text-blue-600"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h4 class="font-semibold text-dark-blue">
+
+                                    Location
+
+                                </h4>
+
+                                <p class="text-gray-600">
+                                    Lagos, Nigeria
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Right -->
+
+                <form class="bg-gray-50 rounded-3xl p-8 shadow-lg">
+
+                    <input
+                        type="text"
+                        placeholder="Full Name"
+                        class="w-full p-4 rounded-xl border border-gray-300 mb-5 outline-none focus:border-blue-600">
+
+                    <input
+                        type="email"
+                        placeholder="Email Address"
+                        class="w-full p-4 rounded-xl border border-gray-300 mb-5 outline-none focus:border-blue-600">
+
+                    <input
+                        type="text"
+                        placeholder="Subject"
+                        class="w-full p-4 rounded-xl border border-gray-300 mb-5 outline-none focus:border-blue-600">
+
+                    <textarea
+                        rows="6"
+                        placeholder="Your Message"
+                        class="w-full p-4 rounded-xl border border-gray-300 mb-6 outline-none focus:border-blue-600"></textarea>
+
+                    <button
+                        class="w-full bg-blue-600 hover:bg-blue-700 transition text-white py-4 rounded-xl font-semibold">
+
+                        Send Message
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+  <!-- ==================== FOOTER ==================== -->
+
+    <footer class="bg-dark-blue text-white py-12">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+
+                <!-- Logo -->
+
+                <div>
+
+                    <h2 class="text-3xl font-bold">
+
+                        Saint
+
+                    </h2>
+
+                    <p class="mt-2 text-gray-300">
+
+                        Building modern web experiences.
+
+                    </p>
+
+                </div>
+
+                <!-- Navigation -->
+
+                <ul class="flex flex-wrap justify-center gap-6 font-medium">
+
+                    <li>
+                        <a href="#home" class="hover:text-blue-400 transition">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#projects" class="hover:text-blue-400 transition">
+                            Projects
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#skills" class="hover:text-blue-400 transition">
+                            Skills
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#services" class="hover:text-blue-400 transition">
+                            Services
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#contact" class="hover:text-blue-400 transition">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!-- Socials -->
+
+                <div class="flex gap-5 text-2xl">
+
+                    <a href="#" class="hover:text-blue-400">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a href="#" class="hover:text-blue-400">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+
+                    <a href="#" class="hover:text-blue-400">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+
+                    <a href="#" class="hover:text-blue-400">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="border-t border-white/20 mt-10 pt-6 text-center text-gray-300">
+
+                © 2026 Damilare Daniels. All Rights Reserved.
+
+            </div>
+
+        </div>
+
+    </footer>
+    
+
+
+</body>
+</html>

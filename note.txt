@@ -1,0 +1,38 @@
+portfolio
+- HEADER
+
+    Hi chat gPT… I want you to create a portfolio for me….
+    Create a header that has Saint as my LOGO on the left hand side and contact-me button on the right hand side, and also my social links in the middle such GitHub, email, linkdin, X 
+    (Twitter) and home… all the socials should in form of icons from font awesome..
+    It should be mobile first responsive, and be responsive on phone, tabs and laptop.. I’ll prefer blue and white for my colour
+
+    Let the social icons be placed on a black background and make it rounded…
+    I want you to use html and tailwind css for this project..
+    Let the header be sticky..
+
+    Hide the logo and contact me button on mobile screen
+
+- HERO 
+
+        Now let’s begin with the hero section…
+        Below the header section, let there be a hero section with two Call-To-Action buttons… view projects and contact me
+
+        The hero section should occupy at least 30% of the vertical length of the page and 100% of the breathe of the page. 
+
+        The hero section should be vertically partitioned into two
+
+        One side of the hero section should display the picture of a me (with the right aspect ratio and with the right pixelization)
+
+        The other side of the hero section should have boldly-written words in large print, telling people my name (Damilare Daniels ) and write words showing that I am a full stack developer.. put underneath a paragraph text about me and also the CTA buttons
+        Remember to make it responsive like we did with the header and maintain the colours and margins
+
+- PROJECT 
+
+        let'a begin with the project section.... 
+        below the hero section, let’s have an h2 and paragraph tag that is centralized...
+        also include 3 product card that consist of my recent project...
+        let the card consist of 1. projectName, 2. Problem it solved, 3. Technology used  Reactjs, Tailwindcss, 4. Github link and Live Demo link
+
+- SKILLS/TECHSTACK, SERVICES, CONTACT SECTION AND FOOTER
+
+
